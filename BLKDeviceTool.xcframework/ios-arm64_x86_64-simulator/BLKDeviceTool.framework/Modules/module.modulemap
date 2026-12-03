@@ -1,0 +1,6 @@
+framework module BLKDeviceTool {
+  umbrella header "BLKDeviceTool.h"
+  export *
+
+  module * { export * }
+}
